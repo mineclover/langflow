@@ -3131,6 +3131,23 @@ wheels = [
 ]
 
 [[package]]
+name = "graphiti-core"
+version = "0.3.21"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "diskcache" },
+    { name = "neo4j" },
+    { name = "numpy" },
+    { name = "openai" },
+    { name = "pydantic" },
+    { name = "tenacity" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/e1/09/fe80ab918875f075c8607788f44f570e5d51c86ad4c51eb6d29f8e0dfa69/graphiti_core-0.3.21.tar.gz", hash = "sha256:1cab74da73f4bfe02099cba2daa87f62576097152d073268f69c9f5d311dc4e2", size = 54178, upload-time = "2024-11-04T16:24:28.707Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/1b/e7/fa91e5dd52bfdbde03cbf8e209c22ef7bc97119cfea6305be483a2b3fa56/graphiti_core-0.3.21-py3-none-any.whl", hash = "sha256:2c5b6001f48d07300101e4d10b57d67c07de615ba7f40e822100717818a13f3f", size = 82637, upload-time = "2024-11-04T16:24:26.523Z" },
+]
+
+[[package]]
 name = "greenlet"
 version = "3.2.3"
 source = { registry = "https://pypi.org/simple" }
@@ -4721,6 +4738,7 @@ dependencies = [
     { name = "google-api-python-client" },
     { name = "google-search-results" },
     { name = "graph-retriever" },
+    { name = "graphiti-core" },
     { name = "huggingface-hub", extra = ["inference"] },
     { name = "ibm-watsonx-ai" },
     { name = "jigsawstack" },
@@ -4918,6 +4936,7 @@ requires-dist = [
     { name = "google-api-python-client", specifier = "==2.154.0" },
     { name = "google-search-results", specifier = ">=2.4.1,<3.0.0" },
     { name = "graph-retriever", specifier = "==0.6.1" },
+    { name = "graphiti-core", specifier = ">=0.3.21" },
     { name = "huggingface-hub", extras = ["inference"], specifier = ">=0.23.2,<1.0.0" },
     { name = "ibm-watsonx-ai", specifier = ">=1.3.1" },
     { name = "jigsawstack", specifier = "==0.2.7" },
@@ -6496,6 +6515,18 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/ee/04/d9a2b278fe89c4cabd962235c9c5d57cc61a44d5c6eb6f657557132d3bcd/needle_python-0.5.0.tar.gz", hash = "sha256:d2309b011fd5d4f30c43168cf2e666dd920a3577b3bf3686d3ce5dd617794097", size = 6696, upload-time = "2025-03-28T17:34:15.994Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/11/8c/c6cb66abaecc382ae9bbf8e2e1b826cd7434d72966fbc379aad96e2d2548/needle_python-0.5.0-py3-none-any.whl", hash = "sha256:523680cd4260bbe74dd03df1eb4c09d91038568dcc218e70791c1a20291db3f9", size = 9596, upload-time = "2025-03-28T17:34:14.776Z" },
+]
+
+[[package]]
+name = "neo4j"
+version = "5.28.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pytz" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/4b/20/733dac16f7cedc80b23093415822c9763302519cba0e7c8bcdb5c01fc512/neo4j-5.28.1.tar.gz", hash = "sha256:ae8e37a1d895099062c75bc359b2cce62099baac7be768d0eba7180c1298e214", size = 231094, upload-time = "2025-02-10T08:36:22.566Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/6a/57/94225fe5e9dabdc0ff60c88cbfcedf11277f4b34e7ab1373d3e62dbdd207/neo4j-5.28.1-py3-none-any.whl", hash = "sha256:6755ef9e5f4e14b403aef1138fb6315b120631a0075c138b5ddb2a06b87b09fd", size = 312258, upload-time = "2025-02-10T08:36:16.209Z" },
 ]
 
 [[package]]
